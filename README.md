@@ -26,12 +26,13 @@ This project demonstrates how the FCFS CPU scheduling algorithm works in Operati
 
 - ## Application Screenshots
 
+## Application Screenshots
+
 ### Main Interface
-![Main Interface](main-interface.webp.jpeg)
+![Main Interface](screenshots/main-interface.webp.jpeg)
 
 ### Gantt Chart
-![Gantt Chart](gantt-chart.webp.jpeg)
-
+![Gantt Chart](screenshots/gantt-chart.webp.jpeg)
 ## Technologies Used
 
 - Python
