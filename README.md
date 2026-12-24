@@ -24,8 +24,6 @@ This project demonstrates how the FCFS CPU scheduling algorithm works in Operati
 - Reset functionality.
 - Scrollable graphical interface.
 
-- ## Application Screenshots
-
 ## Application Screenshots
 
 ### Main Interface
@@ -33,6 +31,7 @@ This project demonstrates how the FCFS CPU scheduling algorithm works in Operati
 
 ### Gantt Chart
 ![Gantt Chart](screenshots/gantt-chart.webp.jpeg)
+
 ## Technologies Used
 
 - Python
